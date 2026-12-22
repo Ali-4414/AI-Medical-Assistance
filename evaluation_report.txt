@@ -1,0 +1,65 @@
+BiLSTM test report
+                                 precision    recall  f1-score   support
+
+                           Acne       1.00      1.00      1.00         7
+                      Arthritis       1.00      1.00      1.00         8
+               Bronchial Asthma       0.70      0.88      0.78         8
+           Cervical spondylosis       1.00      1.00      1.00         9
+                    Chicken pox       0.75      0.67      0.71         9
+                    Common Cold       0.62      0.56      0.59         9
+                         Dengue       0.80      0.89      0.84         9
+          Dimorphic Hemorrhoids       1.00      1.00      1.00         6
+               Fungal infection       0.89      1.00      0.94         8
+                    Hepatitis D       1.00      1.00      1.00         2
+                   Hypertension       1.00      1.00      1.00         8
+                       Impetigo       0.89      0.89      0.89         9
+                       Jaundice       0.88      1.00      0.93         7
+                        Malaria       0.73      1.00      0.84         8
+                       Migraine       1.00      0.78      0.88         9
+                      Pneumonia       1.00      0.88      0.93         8
+                      Psoriasis       0.83      0.56      0.67         9
+                        Typhoid       1.00      0.56      0.71         9
+                 Varicose Veins       0.89      1.00      0.94         8
+                        allergy       0.86      0.86      0.86         7
+                       diabetes       0.88      0.88      0.88         8
+                  drug reaction       0.40      0.57      0.47         7
+gastroesophageal reflux disease       1.00      1.00      1.00         7
+           peptic ulcer disease       1.00      0.71      0.83         7
+        urinary tract infection       0.78      1.00      0.88         7
+
+                       accuracy                           0.85       193
+                      macro avg       0.88      0.87      0.86       193
+                   weighted avg       0.87      0.85      0.85       193
+
+BioBERT test report
+                                 precision    recall  f1-score   support
+
+                           Acne       1.00      1.00      1.00         7
+                      Arthritis       0.89      1.00      0.94         8
+               Bronchial Asthma       1.00      1.00      1.00         8
+           Cervical spondylosis       0.80      0.89      0.84         9
+                    Chicken pox       1.00      0.78      0.88         9
+                    Common Cold       0.88      0.78      0.82         9
+                         Dengue       0.83      0.56      0.67         9
+          Dimorphic Hemorrhoids       1.00      1.00      1.00         6
+               Fungal infection       1.00      1.00      1.00         8
+                    Hepatitis D       0.00      0.00      0.00         2
+                   Hypertension       0.80      1.00      0.89         8
+                       Impetigo       0.75      1.00      0.86         9
+                       Jaundice       0.88      1.00      0.93         7
+                        Malaria       1.00      1.00      1.00         8
+                       Migraine       1.00      0.78      0.88         9
+                      Pneumonia       0.80      1.00      0.89         8
+                      Psoriasis       0.69      1.00      0.82         9
+                        Typhoid       0.69      1.00      0.82         9
+                 Varicose Veins       1.00      0.88      0.93         8
+                        allergy       0.50      0.86      0.63         7
+                       diabetes       0.60      0.38      0.46         8
+                  drug reaction       0.67      0.29      0.40         7
+gastroesophageal reflux disease       1.00      0.43      0.60         7
+           peptic ulcer disease       1.00      0.86      0.92         7
+        urinary tract infection       1.00      1.00      1.00         7
+
+                       accuracy                           0.84       193
+                      macro avg       0.83      0.82      0.81       193
+                   weighted avg       0.85      0.84      0.83       193

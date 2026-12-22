@@ -1,0 +1,1 @@
+{"bilstm_weight": 0.4, "biobert_weight": 0.6, "max_len": 100}
